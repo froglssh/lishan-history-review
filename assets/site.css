@@ -347,15 +347,15 @@ body.page .pagenav::after,.topbar.solid .pagenav::after{content:"";position:abso
 /* 部扉頁：綠底，下緣接紅樓磚牆＋綠窗 */
 .part-opener{padding-bottom:calc(clamp(3.5rem,9vw,6rem) + 64px)}
 .part-opener::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:
-  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='64'%3E%3Crect x='44' y='12' width='32' height='40' fill='%23274C43' stroke='%23F3E6DA' stroke-width='3'/%3E%3Cpath d='M60 12V52M44 28H76' stroke='%23F3E6DA' stroke-width='2'/%3E%3C/svg%3E") 0 0/120px 64px repeat-x,
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='64'%3E%3Crect x='44' y='12' width='32' height='40' fill='%23FAF7F0' stroke='%23274C43' stroke-width='3'/%3E%3Cpath d='M60 12V52M44 28H76' stroke='%23274C43' stroke-width='2.5'/%3E%3C/svg%3E") 0 0/120px 64px repeat-x,
   var(--red) var(--bricks) 0 0/72px 32px}
 .part-opener{border-bottom:4px solid var(--red-d)}
 /* 目次卡：紅樓屋簷 */
 .toc-card{border-top:4px solid var(--red)}
-.toc-card::before{content:"";position:absolute;right:14px;top:14px;width:20px;height:20px;background:linear-gradient(#fff,#fff) 50% 0/2px 100% no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 2px no-repeat,var(--forest-mid);outline:3px solid var(--red)}
+.toc-card::before{content:"";position:absolute;right:14px;top:14px;width:20px;height:20px;background:linear-gradient(var(--forest-mid),var(--forest-mid)) 50% 0/2px 100% no-repeat,linear-gradient(var(--forest-mid),var(--forest-mid)) 0 50%/100% 2px no-repeat,var(--paper);box-shadow:inset 0 0 0 2px var(--forest-mid);outline:3px solid var(--red)}
 /* 章首：章數在紅框綠窗裡 */
-.ch-header2 .ch-num{position:relative;color:#fff;background:var(--forest);border:6px solid var(--red);padding:0;width:clamp(6rem,14vw,7.4rem);height:clamp(6rem,14vw,7.4rem);display:flex;align-items:center;justify-content:center;font-size:clamp(2.6rem,6vw,3.3rem);
-  background-image:linear-gradient(var(--green-l),var(--green-l)),linear-gradient(var(--green-l),var(--green-l));background-size:3px 100%,100% 3px;background-position:center;background-repeat:no-repeat;text-shadow:0 2px 6px rgba(0,0,0,.35);box-shadow:0 0 0 1px var(--red-d)}
+.ch-header2 .ch-num{position:relative;color:var(--forest);background:var(--paper);border:6px solid var(--red);padding:0;width:clamp(6rem,14vw,7.4rem);height:clamp(6rem,14vw,7.4rem);display:flex;align-items:center;justify-content:center;font-size:clamp(2.6rem,6vw,3.3rem);
+  background-image:linear-gradient(to bottom,var(--forest-mid) 0 20%,transparent 20% 80%,var(--forest-mid) 80%),linear-gradient(to right,var(--forest-mid) 0 14%,transparent 14% 86%,var(--forest-mid) 86%);background-size:3px 100%,100% 3px;background-position:center;background-repeat:no-repeat;text-shadow:none;box-shadow:inset 0 0 0 4px var(--forest-mid),0 0 0 1px var(--red-d)}
 .ch-header2 .ch-num.ch-num-txt{font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:.05em}
 .ch-label{color:var(--red)}
 .ch-header2{border-bottom:0;padding-bottom:2rem}
@@ -363,7 +363,7 @@ body.page .pagenav::after,.topbar.solid .pagenav::after{content:"";position:abso
 @media (max-width:640px){.ch-header2 .ch-num{border-right:6px solid var(--red);padding:0}}
 /* 小節標題：小綠窗紅框 */
 h2.sec{border-left:0;padding-left:0;display:flex;align-items:center;gap:.75rem}
-h2.sec::before{content:"";flex:0 0 auto;width:15px;height:15px;background:linear-gradient(var(--paper),var(--paper)) 50% 0/2px 100% no-repeat,linear-gradient(var(--paper),var(--paper)) 0 50%/100% 2px no-repeat,var(--forest-mid);outline:3px solid var(--red)}
+h2.sec::before{content:"";flex:0 0 auto;width:15px;height:15px;background:linear-gradient(var(--forest-mid),var(--forest-mid)) 50% 0/2px 100% no-repeat,linear-gradient(var(--forest-mid),var(--forest-mid)) 0 50%/100% 2px no-repeat,var(--paper);box-shadow:inset 0 0 0 2px var(--forest-mid);outline:3px solid var(--red)}
 p.lead{border-left-color:var(--red)}
 blockquote::before{color:var(--red)}
 .box,.creed-box,.zone-guide,.calligraphy-box{border-top-color:var(--red)}
@@ -375,7 +375,7 @@ th{border-bottom:3px solid var(--red)}
 .site-footer.full.backcover{background:linear-gradient(180deg,#FAF7F0 0%,#EFE8DA 100%);color:#EDE8DC;padding:clamp(3rem,7vw,4.5rem) 0 0}
 .backcover .bc-star{width:min(400px,76vw);margin:0 auto .6rem;filter:drop-shadow(0 6px 12px rgba(30,74,132,.15))}
 .backcover .building{width:min(680px,92vw);height:clamp(110px,18vw,150px);margin:0 auto;background:var(--red) var(--bricks) 0 0/48px 22px;display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,2vw,16px);padding-bottom:clamp(14px,3vw,24px)}
-.backcover .building i{width:clamp(18px,3.4vw,28px);height:clamp(28px,5.4vw,42px);background:linear-gradient(#F3E6DA,#F3E6DA) 50% 0/2px 100% no-repeat,linear-gradient(#F3E6DA,#F3E6DA) 0 40%/100% 2px no-repeat,var(--forest-mid);border:3px solid #F3E6DA}
+.backcover .building i{width:clamp(18px,3.4vw,28px);height:clamp(28px,5.4vw,42px);background:linear-gradient(var(--forest-mid),var(--forest-mid)) 50% 0/2px 100% no-repeat,linear-gradient(var(--forest-mid),var(--forest-mid)) 0 40%/100% 2px no-repeat,var(--paper);border:3px solid var(--forest-mid)}
 .backcover .ground{background:var(--forest);padding:2.6rem 1.25rem 2rem;border-top:4px solid var(--red-d)}
 .backcover .ground img{margin:1.8rem auto .9rem;border-radius:50%;background:#fff;padding:3px}
 .backcover .bc-motto{color:#FAF6ED}
