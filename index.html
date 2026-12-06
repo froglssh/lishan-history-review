@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261206b">
 </head>
 <body class="home">
 <div class="progress" aria-hidden="true"><span></span></div>
@@ -69,7 +69,92 @@
     <p class="bc-body">認識她，才會愛護她。<br/>願每一個麗山人，<br/>都能記得這座山坡是怎麼來的。</p>
   </div>
   <img class="bc-lsstar" src="images/opt/star-of-lishan-flat.png" alt="麗山之星 Star of LiShan" width="900" height="713">
-  <img class="bc-library" src="images/opt/library-clocktower-night.svg" alt="麗山高中圖書館鐘樓夜間點燈插畫" width="800" height="490">
+  <svg class="bc-library" xmlns="http://www.w3.org/2000/svg" viewBox="0 -70 800 490" role="img" aria-label="麗山高中圖書館鐘樓夜間點燈插畫"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14302A"/><stop offset="1" stop-color="#1F3B34"/></linearGradient>
+<pattern id="gb" width="48" height="16" patternUnits="userSpaceOnUse"><rect width="48" height="16" fill="#A3432C"/><path d="M0 .75H48M0 8.75H48M.75 .75V8.75M24.75 8.75V16" stroke="#C4644A" stroke-opacity=".55" stroke-width="1.5" fill="none"/></pattern>
+<pattern id="br" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#8A3D28"/><path d="M0 .5H24M0 6.5H24M.5 .5V6.5M12.5 6.5V12" stroke="#6E2F1F" stroke-width="1" fill="none"/></pattern>
+<linearGradient id="uplight" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE3B0" stop-opacity=".55"/><stop offset=".45" stop-color="#FFE3B0" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<linearGradient id="lav" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9B8F0" stop-opacity=".55"/><stop offset="1" stop-color="#8E7CC3" stop-opacity=".15"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8"/><stop offset="1" stop-color="#F2B655"/></linearGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFBEA" stop-opacity=".95"/><stop offset=".35" stop-color="#FFF4C8" stop-opacity=".45"/><stop offset="1" stop-color="#FFF4C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="podglow" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="win"><rect width="26" height="20" fill="#FFF1C8"/><path d="M13 0V20M0 9H26" stroke="#C9A66A" stroke-width="1.5"/></g>
+<g id="winL"><rect width="26" height="20" fill="#E9E1FF"/><path d="M13 0V20M0 9H26" stroke="#A497CC" stroke-width="1.5"/></g>
+</defs><style>
+.t-halo,.t-halo2,.t-lantern,.t-strip,.t-w,.t-door,.t-pod,.t-clock{transform-box:fill-box;transform-origin:center}
+.t-halo{animation:halo 4s ease-in-out infinite}
+.t-halo2{animation:halo2 2s ease-in-out infinite}
+.t-lantern{animation:lant 2s ease-in-out infinite}
+.t-strip{animation:strip 1s ease-in-out infinite}
+.t-s2{animation-delay:-.5s}
+.t-clock{animation:clock 4s ease-in-out infinite}
+.t-door{animation:door 4s ease-in-out infinite}
+.t-pod{animation:pod 4s ease-in-out infinite}
+.t-w{animation:win 4s steps(1,end) infinite}
+@keyframes halo{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes halo2{0%,100%{opacity:.3}50%{opacity:.9}}
+@keyframes lant{0%,100%{opacity:.85}25%{opacity:1}50%{opacity:.7}60%{opacity:1}}
+@keyframes strip{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes clock{0%,100%{opacity:.9}50%{opacity:1}}
+@keyframes door{0%,100%{opacity:.8}50%{opacity:1}}
+@keyframes pod{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes win{0%{opacity:1}8%{opacity:.35}12%{opacity:1}55%{opacity:.6}60%{opacity:1}}
+.t-w1{animation-delay:-1.30s}
+.t-w2{animation-delay:-0.60s}
+.t-w3{animation-delay:-2.60s}
+.t-w4{animation-delay:-0.29s}
+.t-w5{animation-delay:-2.14s}
+.t-w6{animation-delay:-1.46s}
+.t-w7{animation-delay:-0.23s}
+.t-w8{animation-delay:-2.03s}
+.t-w9{animation-delay:-0.15s}
+.t-w10{animation-delay:-1.73s}
+.t-w11{animation-delay:-0.28s}
+.t-w12{animation-delay:-0.36s}
+.t-w13{animation-delay:-1.70s}
+.t-w14{animation-delay:-3.31s}
+.t-w15{animation-delay:-0.50s}
+.t-w16{animation-delay:-0.89s}
+</style>
+<!-- halo behind top -->
+<ellipse class="t-halo" cx="400" cy="22" rx="135" ry="88" fill="url(#halo)"/><ellipse class="t-halo2" cx="400" cy="30" rx="70" ry="48" fill="url(#halo)"/>
+<!-- wings -->
+<rect x="60" y="150" width="175" height="250" fill="url(#br)"/><rect x="565" y="150" width="175" height="250" fill="url(#br)"/>
+<rect x="60" y="150" width="175" height="250" fill="url(#uplight)"/><rect x="565" y="150" width="175" height="250" fill="url(#uplight)"/>
+<rect x="56" y="142" width="183" height="10" fill="#CFC8D8"/><rect x="561" y="142" width="183" height="10" fill="#CFC8D8"/>
+<g fill="#D9D2C4" opacity=".8"><rect x="60" y="208" width="175" height="7"/><rect x="565" y="208" width="175" height="7"/><rect x="60" y="268" width="175" height="7"/><rect x="565" y="268" width="175" height="7"/></g>
+<g filter="url(#softglow)"><use class="t-w t-w1" href="#win" x="82" y="176"/><use class="t-w t-w2" href="#win" x="132" y="176"/><use class="t-w t-w3" href="#win" x="182" y="176"/><use class="t-w t-w4" href="#win" x="592" y="176"/><use class="t-w t-w5" href="#win" x="642" y="176"/><use class="t-w t-w6" href="#win" x="692" y="176"/>
+<use class="t-w t-w7" href="#win" x="82" y="236"/><use class="t-w t-w8" href="#win" x="132" y="236"/><use class="t-w t-w9" href="#win" x="182" y="236"/><use class="t-w t-w10" href="#win" x="592" y="236"/><use class="t-w t-w11" href="#win" x="642" y="236"/><use class="t-w t-w12" href="#win" x="692" y="236"/></g>
+<!-- middle block with lavender wash -->
+<rect x="235" y="190" width="330" height="210" fill="#B8B0A4"/><rect x="235" y="190" width="330" height="210" fill="url(#lav)"/>
+<g filter="url(#softglow)"><use class="t-w t-w13" href="#winL" x="252" y="212"/><use class="t-w t-w14" href="#winL" x="290" y="212"/><use class="t-w t-w15" href="#winL" x="484" y="212"/><use class="t-w t-w16" href="#winL" x="522" y="212"/></g>
+<!-- tower -->
+<rect x="342" y="70" width="116" height="330" fill="url(#br)"/>
+<rect x="342" y="70" width="116" height="330" fill="url(#uplight)"/>
+<rect x="336" y="64" width="128" height="8" fill="#FFFDF2" filter="url(#softglow)"/>
+<g class="t-lantern" filter="url(#glow)">
+<rect x="350" y="40" width="100" height="24" fill="#FFFCEB" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M370 40V64M390 40V64M410 40V64M430 40V64" stroke="#E8DDB8" stroke-width="1.2"/>
+<path d="M366 40L400 18L434 40Z" fill="#FFF8DC"/>
+<path class="t-strip t-s1" d="M352 72V400" stroke="#FFFFFF" stroke-width="7"/><path class="t-strip t-s2" d="M448 72V400" stroke="#FFFFFF" stroke-width="7"/>
+</g>
+<path d="M400 18V-2" stroke="#9A9A9A" stroke-width="2"/>
+<circle class="t-clock" cx="400" cy="112" r="27" fill="#FFF6DA" stroke="#FFFDF2" stroke-width="3" filter="url(#softglow)"/>
+<g stroke="#2B2B2B" stroke-linecap="round"><path d="M400 112L389.4 104.6" stroke-width="3.4"/><path d="M400 112L417.3 102" stroke-width="2.2"/></g>
+<circle cx="400" cy="112" r="2.4" fill="#2B2B2B"/>
+<g fill="#5A5A5A"><circle cx="400" cy="89" r="1.6"/><circle cx="400" cy="135" r="1.6"/><circle cx="377" cy="112" r="1.6"/><circle cx="423" cy="112" r="1.6"/></g>
+<rect x="342" y="170" width="116" height="7" fill="#E8E2D6" opacity=".85"/><rect x="342" y="232" width="116" height="7" fill="#E8E2D6" opacity=".85"/>
+<!-- podium -->
+<rect x="190" y="300" width="420" height="100" fill="#A9A397"/>
+<rect x="184" y="292" width="432" height="10" fill="#C9C0D6"/>
+<g fill="#9C4A30"><rect x="218" y="330" width="16" height="70"/><rect x="300" y="330" width="16" height="70"/><rect x="484" y="330" width="16" height="70"/><rect x="566" y="330" width="16" height="70"/></g>
+<g class="t-door" fill="url(#amber)" filter="url(#glow)"><rect x="240" y="334" width="54" height="66"/><rect x="368" y="334" width="64" height="66"/><rect x="506" y="334" width="54" height="66"/></g>
+<rect x="184" y="318" width="432" height="7" fill="#B9B0C9"/>
+<rect class="t-pod" x="150" y="330" width="500" height="80" fill="url(#podglow)"/>
+<rect x="0" y="400" width="800" height="20" fill="#8F897D"/>
+</svg>
   <div class="bc-base">
     <img src="images/opt/school-logo.png" alt="麗山高中校徽" width="56" height="56">
   </div>

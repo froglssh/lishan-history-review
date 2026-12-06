@@ -13,7 +13,7 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--topbar) + 16px);-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*:not(.backcover2):not(.backcover2 *){transition:none!important;animation:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.95;font-feature-settings:"palt" 0;text-rendering:optimizeLegibility}
 @media (min-width:900px){body{font-size:1.125rem}}
 img{max-width:100%;height:auto;display:block}
@@ -413,4 +413,3 @@ th{border-bottom:3px solid var(--red)}
 @keyframes bcStar{0%,100%{filter:drop-shadow(0 0 4px rgba(242,211,107,.25)) brightness(.95)}50%{filter:drop-shadow(0 0 22px rgba(242,211,107,.75)) brightness(1.12)}}
 .backcover2 .bc-base img{animation:bcLogo 4s ease-in-out infinite}
 @keyframes bcLogo{0%,100%{box-shadow:0 0 0 rgba(255,236,180,0)}50%{box-shadow:0 0 18px rgba(255,236,180,.8)}}
-@media (prefers-reduced-motion:reduce){.backcover2 *,.backcover2::before,.backcover2::after{animation:none!important}}
