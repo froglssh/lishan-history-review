@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -70 800 490">
+<defs>
+<pattern id="br" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#8A3D28"/><path d="M0 .5H24M0 6.5H24M.5 .5V6.5M12.5 6.5V12" stroke="#6E2F1F" stroke-width="1" fill="none"/></pattern>
+<linearGradient id="uplight" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE3B0" stop-opacity=".55"/><stop offset=".45" stop-color="#FFE3B0" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<linearGradient id="lav" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9B8F0" stop-opacity=".55"/><stop offset="1" stop-color="#8E7CC3" stop-opacity=".15"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8"/><stop offset="1" stop-color="#F2B655"/></linearGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFBEA" stop-opacity=".95"/><stop offset=".35" stop-color="#FFF4C8" stop-opacity=".45"/><stop offset="1" stop-color="#FFF4C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="podglow" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#FFD98A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<g id="win"><rect width="26" height="20" fill="#FFF1C8"/><path d="M13 0V20M0 9H26" stroke="#C9A66A" stroke-width="1.5"/></g>
+<g id="winL"><rect width="26" height="20" fill="#E9E1FF"/><path d="M13 0V20M0 9H26" stroke="#A497CC" stroke-width="1.5"/></g>
+</defs>
+<!-- halo behind top -->
+<ellipse cx="400" cy="22" rx="135" ry="88" fill="url(#halo)"/>
+<!-- wings -->
+<rect x="60" y="150" width="175" height="250" fill="url(#br)"/><rect x="565" y="150" width="175" height="250" fill="url(#br)"/>
+<rect x="60" y="150" width="175" height="250" fill="url(#uplight)"/><rect x="565" y="150" width="175" height="250" fill="url(#uplight)"/>
+<rect x="56" y="142" width="183" height="10" fill="#CFC8D8"/><rect x="561" y="142" width="183" height="10" fill="#CFC8D8"/>
+<g fill="#D9D2C4" opacity=".8"><rect x="60" y="208" width="175" height="7"/><rect x="565" y="208" width="175" height="7"/><rect x="60" y="268" width="175" height="7"/><rect x="565" y="268" width="175" height="7"/></g>
+<g filter="url(#softglow)"><use href="#win" x="82" y="176"/><use href="#win" x="132" y="176"/><use href="#win" x="182" y="176"/><use href="#win" x="592" y="176"/><use href="#win" x="642" y="176"/><use href="#win" x="692" y="176"/>
+<use href="#win" x="82" y="236"/><use href="#win" x="132" y="236"/><use href="#win" x="182" y="236"/><use href="#win" x="592" y="236"/><use href="#win" x="642" y="236"/><use href="#win" x="692" y="236"/></g>
+<!-- middle block with lavender wash -->
+<rect x="235" y="190" width="330" height="210" fill="#B8B0A4"/><rect x="235" y="190" width="330" height="210" fill="url(#lav)"/>
+<g filter="url(#softglow)"><use href="#winL" x="252" y="212"/><use href="#winL" x="290" y="212"/><use href="#winL" x="484" y="212"/><use href="#winL" x="522" y="212"/></g>
+<!-- tower -->
+<rect x="342" y="70" width="116" height="330" fill="url(#br)"/>
+<rect x="342" y="70" width="116" height="330" fill="url(#uplight)"/>
+<rect x="336" y="64" width="128" height="8" fill="#FFFDF2" filter="url(#softglow)"/>
+<g filter="url(#glow)">
+<rect x="350" y="40" width="100" height="24" fill="#FFFCEB" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M370 40V64M390 40V64M410 40V64M430 40V64" stroke="#E8DDB8" stroke-width="1.2"/>
+<path d="M366 40L400 18L434 40Z" fill="#FFF8DC"/>
+<path d="M352 72V400M448 72V400" stroke="#FFFFFF" stroke-width="7"/>
+</g>
+<path d="M400 18V-2" stroke="#9A9A9A" stroke-width="2"/>
+<circle cx="400" cy="112" r="27" fill="#FFF6DA" stroke="#FFFDF2" stroke-width="3" filter="url(#softglow)"/>
+<g stroke="#2B2B2B" stroke-linecap="round"><path d="M400 112L389.4 104.6" stroke-width="3.4"/><path d="M400 112L417.3 102" stroke-width="2.2"/></g>
+<circle cx="400" cy="112" r="2.4" fill="#2B2B2B"/>
+<g fill="#5A5A5A"><circle cx="400" cy="89" r="1.6"/><circle cx="400" cy="135" r="1.6"/><circle cx="377" cy="112" r="1.6"/><circle cx="423" cy="112" r="1.6"/></g>
+<rect x="342" y="170" width="116" height="7" fill="#E8E2D6" opacity=".85"/><rect x="342" y="232" width="116" height="7" fill="#E8E2D6" opacity=".85"/>
+<!-- podium -->
+<rect x="190" y="300" width="420" height="100" fill="#A9A397"/>
+<rect x="184" y="292" width="432" height="10" fill="#C9C0D6"/>
+<g fill="#9C4A30"><rect x="218" y="330" width="16" height="70"/><rect x="300" y="330" width="16" height="70"/><rect x="484" y="330" width="16" height="70"/><rect x="566" y="330" width="16" height="70"/></g>
+<g fill="url(#amber)" filter="url(#glow)"><rect x="240" y="334" width="54" height="66"/><rect x="368" y="334" width="64" height="66"/><rect x="506" y="334" width="54" height="66"/></g>
+<rect x="184" y="318" width="432" height="7" fill="#B9B0C9"/>
+<rect x="150" y="330" width="500" height="80" fill="url(#podglow)"/>
+<rect x="0" y="400" width="800" height="20" fill="#8F897D"/>
+</svg>
