@@ -394,3 +394,23 @@ th{border-bottom:3px solid var(--red)}
 .backcover2 .bc-base img{margin:0;border-radius:50%;background:#fff;padding:3px}
 .backcover2 .bc-foot{margin:0;color:#FBEDE3;opacity:1;text-align:left}
 @media (max-width:640px){.backcover2 .bc-base{flex-direction:column}.backcover2 .bc-foot{text-align:center}}
+
+/* 封底整體燈光動畫（2026-12-06） */
+.site-footer.full.backcover2{position:relative;overflow:hidden}
+.backcover2::before,.backcover2::after{content:"";position:absolute;inset:0 0 40% 0;pointer-events:none;
+  background-image:radial-gradient(circle,#FFF6DA 0 1.2px,transparent 2px),radial-gradient(circle,#FFF6DA 0 1px,transparent 1.8px);
+  background-size:173px 131px,241px 197px;background-position:31px 17px,97px 71px;animation:bcTw 4s ease-in-out infinite}
+.backcover2::after{background-size:211px 163px,137px 229px;background-position:121px 43px,13px 139px;animation-delay:-2s}
+.backcover2>*{position:relative;z-index:1}
+@keyframes bcTw{0%,100%{opacity:.15}50%{opacity:.85}}
+.backcover2 .bc-motto{animation:bcMot 4s ease-in-out infinite}
+@keyframes bcMot{0%,100%{text-shadow:0 0 6px rgba(255,236,180,.25)}50%{text-shadow:0 0 18px rgba(255,236,180,.85),0 0 36px rgba(255,214,120,.45)}}
+.backcover2 .bc-rule{animation:bcRule 4s ease-in-out infinite}
+@keyframes bcRule{0%,100%{box-shadow:0 0 0 rgba(242,211,107,0)}50%{box-shadow:0 0 10px #F2D36B}}
+.backcover2 .bc-body{animation:bcBody 4s ease-in-out infinite}
+@keyframes bcBody{0%,100%{opacity:.8;text-shadow:none}50%{opacity:1;text-shadow:0 0 10px rgba(255,236,180,.6)}}
+.backcover2 .bc-lsstar{animation:bcStar 4s ease-in-out infinite}
+@keyframes bcStar{0%,100%{filter:drop-shadow(0 0 4px rgba(242,211,107,.25)) brightness(.95)}50%{filter:drop-shadow(0 0 22px rgba(242,211,107,.75)) brightness(1.12)}}
+.backcover2 .bc-base img{animation:bcLogo 4s ease-in-out infinite}
+@keyframes bcLogo{0%,100%{box-shadow:0 0 0 rgba(255,236,180,0)}50%{box-shadow:0 0 18px rgba(255,236,180,.8)}}
+@media (prefers-reduced-motion:reduce){.backcover2 *,.backcover2::before,.backcover2::after{animation:none!important}}
