@@ -444,3 +444,5 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .hit-bar .hb-n{color:#F6D77A;font-weight:700;margin:0 .15rem}
 .hit-bar[hidden]{display:none}
 :fullscreen{background:var(--paper)}
+/* 部扉頁底紋：麗山之星（取代壹貳參…大字） */
+.part-watermark.star{font-size:0;width:min(78vw,640px);aspect-ratio:900/713;background:rgba(250,246,237,.075);-webkit-mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat;mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat}
