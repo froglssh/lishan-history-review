@@ -446,10 +446,3 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 :fullscreen{background:var(--paper)}
 /* 部扉頁底紋：麗山之星（取代壹貳參…大字） */
 .part-watermark.star{font-size:0;width:min(78vw,640px);aspect-ratio:900/713;background:rgba(250,246,237,.075);-webkit-mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat;mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat}
-/* 2026-12-07 首頁封面：校名＋創校十大特色 */
-.hero-title{font-size:clamp(1.9rem,7.2vw,4.4rem);letter-spacing:.08em;text-indent:.08em}
-.hero-feat-head{font:700 clamp(.8rem,1.8vw,.95rem) var(--sans);letter-spacing:.32em;color:var(--gold-light);margin:0 0 .7rem}
-.hero-feat{list-style:none;margin:0 auto 2rem;padding:.9rem 1.2rem;max-width:40rem;text-align:left;background:rgba(15,38,32,.55);border:1px solid rgba(223,201,155,.35);border-radius:10px;backdrop-filter:blur(2px)}
-.hero-feat li{display:flex;gap:.8rem;align-items:baseline;font-size:clamp(.92rem,2vw,1.05rem);line-height:1.75}
-.hero-feat .cf-no{flex:0 0 auto;font-weight:700;color:#E9A98A;min-width:1.6em;font-family:var(--serif)}
-.hero-feat strong{color:var(--gold-light)}
