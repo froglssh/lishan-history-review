@@ -446,3 +446,8 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 :fullscreen{background:var(--paper)}
 /* 部扉頁底紋：麗山之星（取代壹貳參…大字） */
 .part-watermark.star{font-size:0;width:min(78vw,640px);aspect-ratio:900/713;background:rgba(250,246,237,.075);-webkit-mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat;mask:url(../images/opt/star-of-lishan-flat.png) center/contain no-repeat}
+
+/* 12/7 封底改版：麗山之星移到文字上方 */
+.backcover2 .bc-lsstar{display:block;width:clamp(180px,26vw,270px);margin:0 auto clamp(1.8rem,4.5vw,2.8rem)}
+.backcover2 .bc-text{margin-bottom:clamp(2.6rem,7vw,4.4rem)}
+.backcover2 .bc-rule{margin:1.2rem auto}
