@@ -457,3 +457,6 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .backcover2 .bc-logo{margin:0;width:4.8rem;display:flex;flex-direction:column;align-items:center;gap:.45rem}
 .backcover2 .bc-logo figcaption{font:600 .82rem/1.2 var(--sans);letter-spacing:.28em;margin-right:-.28em;color:#FBEDE3;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.35)}
 @media (max-width:640px){.backcover2 .bc-logos{padding:0 calc(100vw*.176 - 3.65rem)}.backcover2 .bc-logo img{width:46px;height:46px}.backcover2 .bc-logo figcaption{font-size:.74rem}}
+
+/* 12/7 首頁：校訓框改校旗（去白底融入頁面），校勘說明框下移 */
+.intro .seal-flag{display:block;width:min(480px,86%);height:auto;margin:.4rem auto clamp(3.4rem,8vw,4.6rem)}
