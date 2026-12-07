@@ -451,3 +451,9 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .backcover2 .bc-lsstar{display:block;width:clamp(180px,26vw,270px);margin:0 auto clamp(1.8rem,4.5vw,2.8rem)}
 .backcover2 .bc-text{margin-bottom:clamp(2.6rem,7vw,4.4rem)}
 .backcover2 .bc-rule{margin:1.2rem auto}
+
+/* 12/7 封底三校徽：科學、人文、美麗的山 */
+.backcover2 .bc-logos{width:min(760px,100%);margin:0 auto;display:flex;justify-content:space-between;padding:0 calc(min(760px,100vw)*.176 - 2.4rem);box-sizing:border-box}
+.backcover2 .bc-logo{margin:0;width:4.8rem;display:flex;flex-direction:column;align-items:center;gap:.45rem}
+.backcover2 .bc-logo figcaption{font:600 .82rem/1.2 var(--sans);letter-spacing:.28em;margin-right:-.28em;color:#FBEDE3;white-space:nowrap;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+@media (max-width:640px){.backcover2 .bc-logos{padding:0 calc(100vw*.176 - 3.65rem)}.backcover2 .bc-logo img{width:46px;height:46px}.backcover2 .bc-logo figcaption{font-size:.74rem}}
