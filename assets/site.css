@@ -472,3 +472,5 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .song-mean b{font-family:var(--kai);color:var(--forest)}
 .anniv-row img{aspect-ratio:3/2!important;object-fit:cover!important;object-position:center 30%}
 .anniv-row img[src*="handover"]{object-position:center 20%!important}
+/* 封底動畫：進入視窗才播放 */
+.backcover2 .bc-library:not(.on) *{animation-play-state:paused!important}
