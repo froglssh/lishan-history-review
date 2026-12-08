@@ -40,7 +40,7 @@
   }
   function show(i){
     cur=(i+imgs.length)%imgs.length; var im=imgs[cur];
-    lbImg.src=im.currentSrc||im.src; lbImg.alt=im.alt; lbCap.innerHTML=capFor(im);
+    lbImg.src=im.dataset.full||im.currentSrc||im.src; lbImg.alt=im.alt; lbCap.innerHTML=capFor(im);
   }
   function close(){ lb.hidden=true; body.style.overflow=''; lbImg.removeAttribute('src'); if(lastFocus) lastFocus.focus({preventScroll:true}); }
   imgs.forEach(function(im,i){

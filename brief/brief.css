@@ -110,3 +110,5 @@ body.brief-page{background:var(--paper)}
 .cmp-tag.late{background:var(--forest)}
 .cmp-tag.night{background:#16302A;color:var(--gold-light);border:1px solid var(--gold)}
 .bfig.cmp{margin:1.4rem 0}
+/* 封底動畫：進入視窗才播放 */
+.backcover2 .bc-library:not(.on) *{animation-play-state:paused!important}
