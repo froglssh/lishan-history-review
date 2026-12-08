@@ -471,3 +471,4 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .song-mean p{margin:0 0 .9rem}
 .song-mean b{font-family:var(--kai);color:var(--forest)}
 .anniv-row img{aspect-ratio:3/2!important;object-fit:cover!important;object-position:center 30%}
+.anniv-row img[src*="handover"]{object-position:center 20%!important}
