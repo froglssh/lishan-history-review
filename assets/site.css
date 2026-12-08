@@ -460,3 +460,14 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 
 /* 12/7 首頁：校訓框改校旗（去白底融入頁面），校勘說明框下移 */
 .intro .seal-flag{display:block;width:min(480px,86%);height:auto;margin:.4rem auto clamp(3.4rem,8vw,4.6rem)}
+
+/* 12/8 第十二章：校旗、校歌白話意境、校慶照片 */
+.flag-card{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:1.4rem;align-items:center;background:var(--paper);border:1px solid var(--border);padding:1.3rem;margin:1.6rem 0}
+.flag-card img{width:100%;height:auto;display:block;cursor:zoom-in}
+.flag-card .flag-cap-t{font-family:var(--sans);font-weight:700;color:var(--forest);margin-bottom:.5rem}
+.flag-card p{margin:0 0 .7rem}
+@media (max-width:640px){.flag-card{grid-template-columns:1fr}}
+.song-mean{border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.1rem;margin:1.2rem 0 1.4rem}
+.song-mean p{margin:0 0 .9rem}
+.song-mean b{font-family:var(--kai);color:var(--forest)}
+.anniv-row img{aspect-ratio:3/2!important;object-fit:cover!important;object-position:center 30%}
