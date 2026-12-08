@@ -474,3 +474,6 @@ mark.hit.cur{background:#E9A23B;box-shadow:0 0 0 2px #E9A23B}
 .anniv-row img[src*="handover"]{object-position:center 20%!important}
 /* 封底動畫：進入視窗才播放 */
 .backcover2 .bc-library:not(.on) *{animation-play-state:paused!important}
+/* 校旗：白底整寬，說明在圖下（比照簡化版） */
+.flag-card{display:block!important;background:#fff!important}
+.flag-card img{width:100%!important;max-width:680px;margin:0 auto 1rem!important}
