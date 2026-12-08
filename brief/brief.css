@@ -1,0 +1,71 @@
+/* 簡化版創校史 — 沿用 ../assets/site.css，僅補版面 */
+body.brief-page{background:var(--paper)}
+.brief{padding:0 0 1rem}
+.brief .b-intro,.brief .b-sec{max-width:var(--measure);margin:0 auto;padding:clamp(3rem,8vw,5rem) 1.25rem 1rem}
+.brief p{margin:0 0 1.15em;text-align:justify;text-justify:inter-ideograph}
+.brief h2,.brief h3,.brief h4{font-family:var(--serif);color:var(--forest)}
+.brief h3{font-size:clamp(1.15rem,3vw,1.4rem);line-height:1.5;margin:2.4rem 0 .9rem;padding-left:.8rem;border-left:4px solid var(--brick)}
+.b-kicker{font:500 .8rem var(--sans);letter-spacing:.3em;color:var(--brick);text-align:center!important;margin-bottom:.6rem}
+.b-lead{font-size:clamp(1.7rem,5vw,2.4rem);text-align:center;margin:0 0 1.6rem;letter-spacing:.08em}
+.b-lead2{font-size:1.12rem;color:var(--forest);background:var(--forest-soft);border-left:4px solid var(--forest);padding:1rem 1.2rem;border-radius:2px}
+.b-sec+.b-sec{border-top:1px solid var(--border)}
+.b-head{display:flex;gap:clamp(.9rem,3vw,1.6rem);align-items:center;margin:0 0 2rem;padding-bottom:1.4rem;position:relative}
+.b-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--brick) 0 24px,#B35A44 24px 26px);opacity:.9}
+.b-no{flex:0 0 auto;width:clamp(3.2rem,10vw,4.6rem);height:clamp(3.2rem,10vw,4.6rem);border-radius:50%;background:var(--forest);color:var(--gold-light);display:flex;align-items:center;justify-content:center;font:700 clamp(1.4rem,5vw,2rem)/1 var(--serif)}
+.b-part{font:500 .78rem var(--sans)!important;letter-spacing:.24em;color:var(--brick);margin:0 0 .3rem!important;text-align:left!important}
+.b-head h2{margin:0;font-size:clamp(1.4rem,4.4vw,2.1rem);line-height:1.4;letter-spacing:.03em}
+.b-quote{margin:1.6rem 0;padding:1.1rem 1.3rem;background:#fff;border:1px solid var(--border);border-left:4px solid var(--gold);font-family:var(--kai);font-size:1.05rem;line-height:2}
+.b-quote cite{display:block;text-align:right;font:400 .82rem/1.7 var(--sans);color:var(--muted);margin-top:.6rem;font-style:normal}
+.b-quote.strong{background:var(--forest);color:#EDE8DC;border:0;border-left:4px solid var(--gold)}
+.b-quote.strong cite{color:var(--gold-light)}
+.b-list{list-style:none;margin:1.2rem 0;padding:0}
+.b-list li{background:#fff;border:1px solid var(--border);border-left:4px solid var(--forest);padding:.9rem 1.1rem;margin:0 0 .8rem;font-size:1rem;line-height:1.9}
+.b-list li b{color:var(--brick)}
+.b-eight{list-style:none;counter-reset:e;display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0;padding:0}
+.b-eight li{counter-increment:e;background:#fff;border:1px solid var(--border);padding:.7rem .9rem .7rem 3rem;position:relative;font-size:1rem;line-height:1.6}
+.b-eight li::before{content:counter(e,decimal-leading-zero);position:absolute;left:.8rem;top:.65rem;font:600 1.15rem var(--num);color:var(--brick)}
+@media(max-width:560px){.b-eight{grid-template-columns:1fr}}
+.b-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1.6rem 0}
+.b-stats div{background:var(--forest);color:#FAF6ED;padding:1.1rem .8rem;text-align:center;border-radius:3px;border-bottom:4px solid var(--brick)}
+.b-stats b{display:block;font:600 clamp(1.3rem,4vw,1.65rem)/1.3 var(--num);color:var(--gold-light)}
+.b-stats span{font:400 .8rem/1.6 var(--sans);opacity:.88}
+/* 時間軸 */
+.b-timeline{display:flex;gap:.7rem;overflow-x:auto;padding:1.2rem .2rem 1.1rem;margin:2rem -1.25rem 0;padding-left:1.25rem;padding-right:1.25rem;scroll-snap-type:x proximity;border-top:2px solid var(--forest)}
+.b-timeline .tl{flex:0 0 11.5rem;scroll-snap-align:start;background:#fff;border:1px solid var(--border);border-top:4px solid var(--brick);padding:.8rem .9rem;position:relative}
+.b-timeline .tl b{display:block;font:600 1.05rem var(--num);color:var(--forest);letter-spacing:.04em}
+.b-timeline .tl span{display:block;font:400 .85rem/1.65 var(--sans);color:var(--ink);margin-top:.3rem}
+@media(min-width:1000px){.b-timeline{margin-left:-6rem;margin-right:-6rem;padding-left:6rem;padding-right:6rem}}
+/* 圖 */
+.bfig{margin:1.8rem 0;display:grid;gap:1rem}
+.bfig figure{margin:0}
+.bfig img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#EFEBE2;border-radius:2px;cursor:zoom-in}
+.bfig.one img{max-height:70vh}
+.bfig.one.doc img{aspect-ratio:auto;background:#fff;border:1px solid var(--border);padding:.4rem}
+.bfig.one img[src$="curr-108-3stage.jpg"],.bfig.one img[src$="plate-curriculum-tight.jpg"],.bfig.one img[src$="doc-860604-scale.jpg"],.bfig.one img[src$="doc-890619-founding.jpg"],.bfig.one img[src$="fac-org-clean.jpg"],.bfig.one img[src$="fac-consult1.jpg"],.bfig.one img[src$="fac-eia-cover.jpg"]{aspect-ratio:auto;background:#fff}
+.bfig figcaption{font:400 .86rem/1.75 var(--sans);color:var(--muted);margin-top:.5rem;padding-left:.7rem;border-left:2px solid var(--gold)}
+.bfig.pair{grid-template-columns:repeat(2,1fr)}
+@media(max-width:640px){.bfig.pair{grid-template-columns:1fr}}
+.closing-pair img{aspect-ratio:4/3}
+.b-step{background:var(--forest-soft);border-left:4px solid var(--forest);padding:1.2rem 1.4rem;margin:2rem 0}
+.b-step h4{margin:0 0 .7rem;font-size:1.1rem}
+.b-src{font:400 .82rem/1.7 var(--sans);color:var(--muted);text-align:right!important;margin:0!important}
+/* 校名裁示 */
+.b-verdict{display:grid;gap:.8rem;margin:1.4rem 0}
+.b-verdict div{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--border);padding:1rem 1.2rem;line-height:1.9}
+.b-verdict b{flex:0 0 2.2rem;height:2.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 1.1rem var(--num);color:#fff}
+.v-no{border-left:4px solid var(--brick)!important}.v-no b{background:var(--brick)}
+.v-yes{border-left:4px solid var(--forest)!important}.v-yes b{background:var(--forest)}
+/* 校長 */
+.b-principals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:1.6rem 0}
+.b-principals figure{margin:0;background:#fff;border:1px solid var(--border);border-top:4px solid var(--brick)}
+.b-principals img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;cursor:zoom-in}
+.b-principals figcaption{padding:.8rem .9rem 1rem;font:400 .86rem/1.7 var(--sans)}
+.b-principals b{display:block;font:700 1.15rem var(--serif);color:var(--forest)}
+.b-principals span{display:block;color:var(--brick);font-size:.78rem;margin:.1rem 0 .4rem}
+.b-principals em{font-style:normal;color:var(--ink)}
+.b-more{text-align:center!important;margin-top:2rem}
+.b-more a{display:inline-block;padding:.7rem 1.4rem;border:1px solid var(--forest);border-radius:999px;text-decoration:none;font:500 .95rem var(--sans);color:var(--forest)}
+.b-more a:hover{background:var(--forest);color:#fff}
+.brief .emblem-card,.brief .flag-card{grid-template-columns:minmax(120px,160px) 1fr}
+@media(max-width:640px){.brief .emblem-card,.brief .flag-card{grid-template-columns:1fr}.brief .emblem-card img{width:140px;max-width:140px;margin:0 auto}.song-box{grid-template-columns:1fr}}
+.brief .table-wrap table{min-width:0}
