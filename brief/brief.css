@@ -69,3 +69,33 @@ body.brief-page{background:var(--paper)}
 .brief .emblem-card,.brief .flag-card{grid-template-columns:minmax(120px,160px) 1fr}
 @media(max-width:640px){.brief .emblem-card,.brief .flag-card{grid-template-columns:1fr}.brief .emblem-card img{width:140px;max-width:140px;margin:0 auto}.song-box{grid-template-columns:1fr}}
 .brief .table-wrap table{min-width:0}
+/* 籌備組織簡圖 */
+.b-org{margin:2rem auto;max-width:36rem;display:flex;flex-direction:column;align-items:center;background:#fff;border:1px solid var(--border);padding:1.6rem 1.2rem 1.2rem;border-radius:3px}
+.o-node{text-align:center;border-radius:6px;padding:.7rem 1.2rem;min-width:13rem;color:#FAF6ED}
+.o-node b{display:block;font:700 1.05rem var(--serif);letter-spacing:.06em}
+.o-node span{display:block;font:400 .8rem var(--sans);opacity:.9;margin-top:.15rem}
+.o1{background:var(--forest)}
+.o2{background:var(--forest-mid)}
+.o3{background:var(--brick);min-width:17rem}
+.o4{background:#fff;color:var(--forest);border:2px solid var(--forest);min-width:0;flex:1;padding:.6rem .5rem}
+.o-line{width:2px;height:1.1rem;background:var(--gold)}
+.o-row{display:flex;gap:.7rem;width:100%;position:relative;padding-top:1rem;margin-top:-.1rem}
+.o-row::before{content:"";position:absolute;top:0;left:16.6%;right:16.6%;height:1rem;border:2px solid var(--gold);border-bottom:0}
+.o-row::after{content:"";position:absolute;top:0;left:50%;height:1rem;width:2px;background:var(--gold);transform:translateX(-1px)}
+.o-cap{font:400 .86rem/1.75 var(--sans)!important;color:var(--muted);text-align:left!important;margin:1.2rem 0 0!important;padding-left:.7rem;border-left:2px solid var(--gold);align-self:stretch}
+@media(max-width:480px){.o-node{min-width:0;width:100%}.o3{min-width:0}.o-row{gap:.4rem}.o4 b{font-size:.92rem}}
+/* 專題研究三階段 */
+.b-flow{list-style:none;margin:2rem 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;position:relative;counter-reset:f}
+.b-flow::before{content:"";position:absolute;left:16%;right:16%;top:1.4rem;height:3px;background:linear-gradient(90deg,var(--gold),var(--brick));z-index:0}
+.b-flow li{position:relative;z-index:1;text-align:center}
+.f-no{display:flex;width:2.8rem;height:2.8rem;margin:0 auto -1.4rem;border-radius:50%;background:var(--forest);color:var(--gold-light);align-items:center;justify-content:center;font:700 1.25rem var(--serif);border:3px solid var(--paper);position:relative;z-index:2}
+.f-card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--brick);border-radius:3px;padding:2rem 1rem 1.1rem;height:100%}
+.f-card em{display:block;font:500 .78rem var(--sans);letter-spacing:.18em;color:var(--brick);font-style:normal}
+.f-card b{display:block;font:700 1.2rem var(--serif);color:var(--forest);margin:.2rem 0 .5rem}
+.f-card p{font:400 .88rem/1.8 var(--sans);margin:0!important;text-align:left!important;color:var(--ink)}
+@media(max-width:640px){.b-flow{grid-template-columns:1fr;gap:1.6rem}.b-flow::before{left:1.4rem;right:auto;width:3px;top:1.4rem;bottom:1.4rem;height:auto;background:linear-gradient(180deg,var(--gold),var(--brick))}.f-no{margin:0 0 -1.4rem 0}.f-card{padding-left:3.4rem;text-align:left;padding-top:1.1rem}.f-no{position:absolute;left:0;top:.8rem;margin:0}.b-flow li{text-align:left}}
+/* 校旗：整區白底、圖放大 */
+.brief .flag-card{background:#fff;grid-template-columns:minmax(260px,400px) 1fr}
+.brief .flag-card img{background:#fff}
+@media(max-width:640px){.brief .flag-card{grid-template-columns:1fr}}
+.o-node b{color:inherit}.o4 b{color:var(--forest)}
