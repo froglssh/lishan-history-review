@@ -112,3 +112,4 @@ body.brief-page{background:var(--paper)}
 .bfig.cmp{margin:1.4rem 0}
 /* 封底動畫：進入視窗才播放 */
 .backcover2 .bc-library:not(.on) *{animation-play-state:paused!important}
+.bfig.pano img{aspect-ratio:auto;background:#fff;max-height:none}
