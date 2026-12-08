@@ -99,3 +99,6 @@ body.brief-page{background:var(--paper)}
 .brief .flag-card img{background:#fff}
 @media(max-width:640px){.brief .flag-card{grid-template-columns:1fr}}
 .o-node b{color:inherit}.o4 b{color:var(--forest)}
+.flag-wide .uniform-card{background:#fff}
+.flag-wide .uniform-card img{width:100%;height:auto}
+.bfig.one img[src$="curr-108-hd.jpg"]{aspect-ratio:auto;background:#fff;max-height:none}
