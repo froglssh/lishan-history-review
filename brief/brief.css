@@ -102,3 +102,11 @@ body.brief-page{background:var(--paper)}
 .flag-wide .uniform-card{background:#fff}
 .flag-wide .uniform-card img{width:100%;height:auto}
 .bfig.one img[src$="curr-108-hd.jpg"]{aspect-ratio:auto;background:#fff;max-height:none}
+.b-quote::before{content:none!important}
+.bfig.tri{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.bfig.tri{grid-template-columns:1fr}}
+.cmp-img{position:relative}
+.cmp-tag{position:absolute;left:.6rem;top:.6rem;z-index:2;font:700 .78rem var(--sans);letter-spacing:.08em;padding:.28rem .7rem;border-radius:999px;color:#fff;background:var(--brick);box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.cmp-tag.late{background:var(--forest)}
+.cmp-tag.night{background:#16302A;color:var(--gold-light);border:1px solid var(--gold)}
+.bfig.cmp{margin:1.4rem 0}
