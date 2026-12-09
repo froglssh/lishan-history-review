@@ -113,3 +113,6 @@ body.brief-page{background:var(--paper)}
 /* 封底動畫：進入視窗才播放 */
 .backcover2 .bc-library:not(.on) *{animation-play-state:paused!important}
 .bfig.pano img{aspect-ratio:auto;background:#fff;max-height:none}
+/* 全頁圖版 */
+.bfig.plate-full img{max-height:none;aspect-ratio:auto;background:#fff;width:100%}
+.bfig.plate-full{max-width:760px;margin-left:auto;margin-right:auto}
