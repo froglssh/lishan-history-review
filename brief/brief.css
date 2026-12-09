@@ -116,3 +116,9 @@ body.brief-page{background:var(--paper)}
 /* 全頁圖版 */
 .bfig.plate-full img{max-height:none;aspect-ratio:auto;background:#fff;width:100%}
 .bfig.plate-full{max-width:760px;margin-left:auto;margin-right:auto}
+/* 動土宣傳單與文案 */
+.b-flyer{margin:2rem 0}
+.b-flyer .bfig.one img{max-height:none;width:100%}
+.b-flyer-text{background:#fff;border:1px solid var(--border);border-left:4px solid var(--gold);padding:1.2rem 1.4rem;margin-top:1rem}
+.b-flyer-text h4{margin:0 0 .8rem;font-size:1.1rem}
+.b-flyer-text p:last-child{margin-bottom:0}
